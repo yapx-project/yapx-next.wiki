@@ -22,7 +22,7 @@
 
 `[GET] /api/users/[uuid]/followers?limit=25&offset=0 подписчики`
 
-`[GET] /api/users/[uuid]/followed?limit=25&offset=0 подписки`
+`[GET] /api/users/[uuid]/following?limit=25&offset=0 подписки`
 
 `[PUT] /api/users/[uuid]/follow - подписаться`
 
