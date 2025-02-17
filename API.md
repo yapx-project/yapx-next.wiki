@@ -5,7 +5,9 @@
 
 `[POST] /api/auth/signin/credentials - вход по email, password`
 
-`[POST] /api/auth/signin/[provider]/callback - oAuth`
+`[GET] /api/auth/signin/[provider] - oAuth init`
+
+`[POST] /api/auth/signin/[provider]/callback - oAuth callback`
 
 `[GET] /api/auth/me - получить свой профиль`
 
