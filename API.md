@@ -24,11 +24,11 @@
 
 `[GET] /api/users/[uuid]/followed?limit=25&offset=0 подписки`
 
-`[PUT] /api/users/[uuid]/follow - подписаться.`
+`[PUT] /api/users/[uuid]/follow - подписаться`
 
-`[DELETE] /api/users/[uuid]/follow - отписаться.`
+`[DELETE] /api/users/[uuid]/follow - отписаться`
 
-`[DELETE] /api/users/[uuid]/removefollow - удалить из подписчиков.`
+`[DELETE] /api/users/[uuid]/removefollow - удалить из подписчиков`
 
 ## Posts
 `[GET] /api/posts?limit=25&offset=0 - получить список постов`
@@ -51,4 +51,4 @@
 
 
 ## Attachments
-`[POST] /api/attachmets - загрузить файл, возвращает file_id который нужно присоединить к посту или аватару. НЕ РЕАЛИЗОВАНО.`
+`[POST] /api/attachmets - загрузить файл, возвращает file_id который нужно присоединить к посту или аватару. НЕ РЕАЛИЗОВАНО`
